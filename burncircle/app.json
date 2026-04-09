@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "Burn Circle",
+    "slug": "burncircle",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0A0A0A"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.burncircle.app",
+      "buildNumber": "1",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Burn Circle uses your camera to capture your workout proof photo.",
+        "NSPhotoLibraryUsageDescription": "Burn Circle needs access to your photos to share your workout.",
+        "NSUserNotificationsUsageDescription": "Burn Circle notifies you when your crew posts a workout."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0A0A0A"
+      },
+      "package": "com.burncircle.app",
+      "permissions": ["CAMERA", "READ_EXTERNAL_STORAGE", "WRITE_EXTERNAL_STORAGE"]
+    },
+    "plugins": [
+      "expo-camera",
+      "expo-image-picker",
+      "expo-media-library",
+      ["expo-notifications", { "color": "#FF6B00" }]
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "Brutal AM",
+    "slug": "brutalAM",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0D0D0D"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.brutalAM.app",
+      "buildNumber": "1",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Brutal AM uses your camera to count push-ups so you can dismiss your alarm.",
+        "NSUserNotificationsUsageDescription": "Brutal AM needs notifications to fire your alarm.",
+        "UIBackgroundModes": ["audio", "fetch", "remote-notification"]
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0D0D0D"
+      },
+      "package": "com.brutalAM.app",
+      "permissions": ["CAMERA", "VIBRATE", "RECEIVE_BOOT_COMPLETED", "WAKE_LOCK"]
+    },
+    "plugins": [
+      "expo-camera",
+      "expo-av",
+      "expo-sensors",
+      [
+        "expo-notifications",
+        { "color": "#FF3B30" }
+      ]
+    ]
+  }
+}
